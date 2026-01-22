@@ -1,0 +1,17 @@
+<div class="header">
+  <h1>Travel Explorer</h1>
+  <p>Discover amazing destinations around the world</p>
+</div>
+
+<div class="grid">
+  <div class="card" *ngFor="let d of destinations">
+    <img [src]="d.image" />
+
+    <div class="info">
+      <h3>{{ d.name }}</h3>
+      <p class="country">{{ d.country }}</p>
+      <p>{{ d.description }}</p>
+      <span class="badge">Popular</span>
+    </div>
+  </div>
+</div>
