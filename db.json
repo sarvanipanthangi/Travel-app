@@ -1,0 +1,185 @@
+{
+  "destinations": [
+    {
+      "id": 1,
+      "name": "Bali",
+      "country": "Indonesia",
+      "description": "A tropical paradise known for its lush rice terraces, beautiful temples, stunning beaches, and vibrant nightlife. Perfect for both relaxation and adventure.",
+      "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600",
+      "popularity": 5
+    },
+    {
+      "id": 2,
+      "name": "Paris",
+      "country": "France",
+      "description": "The City of Light, home to the iconic Eiffel Tower, world-class cuisine, art museums, and charming cobblestone streets. A dream destination for romantics.",
+      "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600",
+      "popularity": 5
+    },
+    {
+      "id": 3,
+      "name": "Tokyo",
+      "country": "Japan",
+      "description": "A dazzling mix of ultramodern and traditional, from neon-lit skyscrapers to historic temples. Experience unique Japanese culture, food, and technology.",
+      "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600",
+      "popularity": 4
+    },
+    {
+      "id": 4,
+      "name": "Santorini",
+      "country": "Greece",
+      "description": "Famous for its whitewashed buildings with blue domes, dramatic volcanic cliffs, and spectacular sunsets over the Aegean Sea. A Mediterranean gem.",
+      "image": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=600",
+      "popularity": 4
+    },
+    {
+      "id": 5,
+      "name": "New York City",
+      "country": "USA",
+      "description": "The city that never sleeps! Iconic skyline, Broadway shows, Central Park, world-famous food scene, and endless entertainment make this a must-visit.",
+      "image": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=600",
+      "popularity": 5
+    }
+  ],
+  "packages": [
+    {
+      "id": 1,
+      "destinationId": 1,
+      "title": "Bali Bliss - 7 Days",
+      "price": 899,
+      "duration": "7 Days / 6 Nights",
+      "rating": 4.8,
+      "itinerary": [
+        "Day 1: Arrival at Ngurah Rai Airport, hotel check-in, welcome dinner",
+        "Day 2: Ubud Rice Terraces and Monkey Forest visit",
+        "Day 3: Tanah Lot Temple and sunset beach walk",
+        "Day 4: White water rafting on Ayung River",
+        "Day 5: Seminyak Beach and spa day",
+        "Day 6: Uluwatu Cliff Temple and Kecak dance show",
+        "Day 7: Shopping at Kuta Market, departure"
+      ]
+    },
+    {
+      "id": 2,
+      "destinationId": 1,
+      "title": "Bali Budget Explorer - 5 Days",
+      "price": 599,
+      "duration": "5 Days / 4 Nights",
+      "rating": 4.3,
+      "itinerary": [
+        "Day 1: Airport pickup, hostel check-in, beach walk",
+        "Day 2: Ubud art village and local food tour",
+        "Day 3: Tanah Lot Temple visit",
+        "Day 4: Surfing lessons at Kuta Beach",
+        "Day 5: Free time and departure"
+      ]
+    },
+    {
+      "id": 3,
+      "destinationId": 2,
+      "title": "Paris Romantic Getaway - 6 Days",
+      "price": 1499,
+      "duration": "6 Days / 5 Nights",
+      "rating": 4.9,
+      "itinerary": [
+        "Day 1: Arrival at CDG Airport, hotel check-in, Seine River cruise",
+        "Day 2: Eiffel Tower, Champs-Elysees and Arc de Triomphe",
+        "Day 3: Louvre Museum and Notre Dame Cathedral",
+        "Day 4: Versailles Palace day trip",
+        "Day 5: Montmartre, Sacre-Coeur, shopping at Le Marais",
+        "Day 6: Breakfast at a cafe, departure"
+      ]
+    },
+    {
+      "id": 4,
+      "destinationId": 3,
+      "title": "Tokyo Culture Tour - 8 Days",
+      "price": 1299,
+      "duration": "8 Days / 7 Nights",
+      "rating": 4.7,
+      "itinerary": [
+        "Day 1: Arrival at Narita Airport, hotel check-in",
+        "Day 2: Shibuya Crossing, Harajuku and Takeshita Street",
+        "Day 3: Senso-ji Temple in Asakusa, Tokyo Skytree",
+        "Day 4: Day trip to Mount Fuji and Hakone",
+        "Day 5: Tsukiji Fish Market, Odaiba waterfront",
+        "Day 6: Akihabara electronics and anime district",
+        "Day 7: Shinjuku Gyoen garden, nightlife in Roppongi",
+        "Day 8: Last minute shopping, departure"
+      ]
+    },
+    {
+      "id": 5,
+      "destinationId": 4,
+      "title": "Santorini Sunset Package - 5 Days",
+      "price": 1799,
+      "duration": "5 Days / 4 Nights",
+      "rating": 4.9,
+      "itinerary": [
+        "Day 1: Arrival at Santorini Airport, Oia village check-in",
+        "Day 2: Caldera boat tour and hot springs",
+        "Day 3: Akrotiri archaeological site, Red Beach",
+        "Day 4: Wine tasting tour, sunset watching at Oia",
+        "Day 5: Fira town walk, departure"
+      ]
+    },
+    {
+      "id": 6,
+      "destinationId": 5,
+      "title": "New York City Highlights - 7 Days",
+      "price": 1899,
+      "duration": "7 Days / 6 Nights",
+      "rating": 4.6,
+      "itinerary": [
+        "Day 1: Arrival at JFK, Times Square evening walk",
+        "Day 2: Statue of Liberty and Ellis Island ferry",
+        "Day 3: Central Park, Metropolitan Museum of Art",
+        "Day 4: Brooklyn Bridge walk, DUMBO neighborhood",
+        "Day 5: Broadway show, Fifth Avenue shopping",
+        "Day 6: One World Trade Center, 9/11 Memorial",
+        "Day 7: Breakfast at a New York diner, departure"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Rahul Sharma",
+      "email": "rahul.sharma@email.com"
+    },
+    {
+      "id": 2,
+      "name": "Priya Patel",
+      "email": "priya.patel@email.com"
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1,
+      "userId": 1,
+      "packageId": 1,
+      "travelDate": "2025-08-15",
+      "travelers": 2,
+      "totalPrice": 1798,
+      "status": "confirmed"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "packageId": 3,
+      "travelDate": "2025-10-20",
+      "travelers": 1,
+      "totalPrice": 1499,
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "packageId": 5,
+      "travelDate": "2025-09-05",
+      "travelers": 3,
+      "totalPrice": 5397,
+      "status": "confirmed"
+    }
+  ]
+}
